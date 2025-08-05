@@ -1,0 +1,11 @@
+.App {
+  text-align: center;
+  margin-top: 50px;
+  font-family: sans-serif;
+}
+
+h1 {
+  color: #3498db;
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
